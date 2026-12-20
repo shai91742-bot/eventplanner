@@ -58,7 +58,7 @@ html, body, [class*="css"] {font-family: "Arial Black", "Trebuchet MS", sans-ser
 }
 [data-testid="stMain"], [data-testid="stMainBlockContainer"] {background: transparent !important;}
 [data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"], [data-testid="collapsedControl"],
-[data-testid="stAppDeployButton"], .stDeployButton, #MainMenu, footer {display: none !important;}
+[data-testid="stAppDeployButton"], .stDeployButton, #MainMenu,footer,[data-testid="stToolbar"],[data-testid="stAppDeployButton"],.stDeployButton{display: none !important;}
 .block-container {padding-top: 1.6rem; max-width: 1180px;}
 
 /* ----- Animations ----- */
